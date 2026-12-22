@@ -1,5 +1,5 @@
 # Projet-Power-BI---Gestion-ventes
-# Tableau de bord Power BI – Analyse des ventes, produits, employés et livraisons.
+# Tableau de bord Power BI – Analyse des ventes.
 
 Compte-rendu et projet de Business Intelligence réalisé avec **Power BI Desktop** à partir de la base de données **SQL Server `ventes`**, préparé par **Cheikh Tidiane DIOUF** (Formateur : **M. MICKAEL**, décembre 2026).
 
